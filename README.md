@@ -200,7 +200,7 @@ To build scalable tools that guide experiments and help design new semiconductor
  
 `2D semiconductors` · `Crystal growth` · `Multiscale modelling` · `FEA` · `CVD` · `Raman` · `AFM` · `FESEM` · `XPS` · `XRD` · `EDS`
  
-**Currently exploring:** `MACE` · `NequIP` · `Graph neural networks` · `Spiking neural networks` · `HPC`
+*Currently exploring:* `MACE` · `NequIP` · `Graph neural networks` · `Spiking neural networks` · `HPC`
  
 ---
  
