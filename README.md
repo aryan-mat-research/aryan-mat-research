@@ -18,11 +18,11 @@
 flowchart LR
   subgraph E["1. Electronic"]
     D["DFT and AIMD<br/>energies, forces,<br/>barriers"]
-    V["VQE<br/>small<br/>fragments"]:
+    V["VQE<br/>small<br/>fragments"]:::explore
   end
   subgraph L["2. Learned models (core)"]
     M["Scientific ML<br/>potentials"]
-    S["Spiking<br/>neural nets"]:
+    S["Spiking<br/>neural nets"]:::explore
   end
   subgraph A["3. Atomistic + kinetic (core)"]
     MD["MD<br/>LAMMPS"]
