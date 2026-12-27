@@ -12,37 +12,58 @@
 > My methods include first-principles modelling (DFT, AIMD), molecular dynamics (LAMMPS), stochastic modelling (KMC), finite element analysis (FEA), quantum algorithms for materials simulation (VQE), scientific machine learning and high-performance computing (HPC). I am also studying spiking neural network algorithms.
  
 ## Future Research Map
-```mermaid
+
+%%{init: {
+  "flowchart": {
+    "nodeSpacing": 8,
+    "rankSpacing": 10,
+    "diagramPadding": 2,
+    "padding": 2,
+    "useMaxWidth": true
+  },
+  "themeVariables": {
+    "fontSize": "9px"
+  }
+}}%%
+
 flowchart TB
-  Q["Predict the structure, growth and properties of 2D TMDCs<br/>at lower computational cost"]
+
+  Q["Predict structure, growth & properties<br/>of 2D TMDCs at lower computational cost"]
+
   subgraph E["1. Electronic scale"]
-    D["DFT and AIMD<br/>energies, forces, barriers"]
-    V["VQE<br/>small correlated fragments"]:::explore
+    D["DFT and AIMD<br/>Energies · Forces · Barriers"]
+    V["VQE<br/>Small correlated fragments"]:::explore
   end
+
   subgraph L["2. Learned models (algorithm core)"]
-    M["Scientific ML<br/>interatomic potentials"]
-    S["Spiking neural networks<br/>low-cost surrogates"]:::explore
+    M["Scientific ML<br/>Interatomic potentials"]
+    S["Spiking neural networks<br/>Low-cost surrogates"]:::explore
   end
-  subgraph A["3. Atomistic and kinetic scale (algorithm core)"]
+
+  subgraph A["3. Atomistic and kinetic scale"]
     MD["Molecular dynamics<br/>LAMMPS"]
-    K["Kinetic Monte Carlo<br/>growth kinetics"]
+    K["Kinetic Monte Carlo<br/>Growth kinetics"]
   end
+
   subgraph C["4. Continuum scale"]
-    F["FEA<br/>strain and mechanical response"]
+    F["FEA<br/>Strain · Mechanical response"]
   end
+
   Q --> E
-  D -->|training data| M
-  V -.->|benchmarks| D
-  M -->|forces| MD
-  S -.->|compare accuracy and cost| M
-  MD -->|events| K
-  D -->|barriers| K
-  K -->|morphology| F
-  D -->|elastic constants| F
-  H["HPC: parallel algorithms across all scales"]
+  D -->|Training data| M
+  V -.->|Benchmarks| D
+  M -->|Forces| MD
+  S -.->|Accuracy and cost| M
+  MD -->|Events| K
+  D -->|Barriers| K
+  K -->|Morphology| F
+  D -->|Elastic constants| F
+
+  H["HPC: Parallel algorithms across all scales"]
   C --- H
-  classDef explore stroke-dasharray:6 4,stroke-width:2px
-```
+
+  classDef explore stroke-dasharray:4 3,stroke-width:1px
+
 Dashed items and links are exploratory.
  
 ## 🎓 PhD Goal
