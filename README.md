@@ -6,13 +6,15 @@
 <a href="mailto:niamtaryan@gmail.com"><img src="https://img.shields.io/badge/Email-b45309?style=for-the-badge" alt="Email"></a>
 </p>
  
-## 👤 About Me
-I am a 2026 mechanical engineering graduate and PhD applicant working in computational materials science, with a focus on two-dimensional semiconductors (TMDCs).
+# 🧑‍💻 About Me
 
-**Methods I work with:** DFT, AIMD, molecular dynamics (LAMMPS), kinetic Monte Carlo (KMC), finite element analysis (FEA) and the variational quantum eigensolver (VQE)
+#### Hi, I'm Aryan, a 2026 mechanical engineering graduate , now working at IIT Hyderabad and a PhD applicant.
 
-**Currently learning:** scientific machine learning, spiking neural networks and high-performance computing (HPC)
+* 🧮 **Research interests:** computational algorithms for faster, accurate materials simulation, applied to 2D semiconductors (TMDCs)
+* ⚙️ **Methods:** DFT, AIMD, molecular dynamics, KMC, FEA and VQE
+* 🚀 **Currently exploring:** scientific machine learning, spiking neural networks and HPC
 
+---
 ## Future Research Map
 
 ```mermaid
