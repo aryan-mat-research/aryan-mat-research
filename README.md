@@ -66,9 +66,10 @@ To build scalable tools that guide experiments and help design new semiconductor
 | 2D semiconductors and TMDCs | Scientific ML and physics-informed modelling |
 | Quantum computing and VQE for materials | |
  
-## 🔬 Research Experience
  
-<details open>
+## Research Experience
+ 
+<details>
 <summary><b>🟣 Project Assistant, Advanced Electron Devices Lab, IIT Hyderabad</b> (June 2026 – Present)</summary>
  
 *Electrical Engineering · Advisor: Prof. Dr. Shubhadeep Bhattacharjee*
@@ -151,46 +152,50 @@ To build scalable tools that guide experiments and help design new semiconductor
 `Python` `OpenCV` `Google Colab`
 </details>
  
-## 💻 Academic and Computational Projects
+## Projects
  
-### 🌀 Quantum Simulation for Molecules and Materials (2026 – Present, independent)
+<details>
+<summary><b>🌀 Quantum Simulation for Molecules and Materials (2026 – Present, independent)</b></summary>
+ 
 - PySCF + Qiskit workflow for molecular electronic Hamiltonians.
 - Classical reference calculations and electronic configurations.
 - Active-space reduction, fermion-to-qubit mapping and VQE.
 - Excitation-based ansätze and energy convergence against classical references.
  
-### 🧊 Schwarz Primitive TPMS Lattices (B.Tech major project, Jan – May 2026, grade A+)
+</details>
+ 
+<details>
+<summary><b>🧊 Schwarz Primitive TPMS Lattices (B.Tech major project, Jan – May 2026, grade A+)</b></summary>
+ 
 *Supervisor: Dr. Aruna Thakur*
 - Implicit Fourier level-set geometry; 3×3×3 lattice at 9.4% relative density (voxelisation, Marching Cubes).
 - B-Rep/STEP reconstruction with a hex-dominant/tetrahedral mesh.
 - Compression from 0–30 N: structural steel, Ti-6Al-4V, magnesium alloy.
 - Von Mises stress, deformation, apparent Young's modulus, mesh convergence and Gibson–Ashby validation.
  
-### 🧪 Gas Adsorption and Diffusion in Bio-MOF-11 (B.Tech semester project, Aug – Nov 2025)
+</details>
+ 
+<details>
+<summary><b>🧪 Gas Adsorption and Diffusion in Bio-MOF-11 (B.Tech semester project, Aug – Nov 2025)</b></summary>
+ 
 *Supervisor: Dr. Aruna Thakur*
 - Studied CO₂, CH₄ and H₂ adsorption and diffusion in Bio-MOF-11, using data from a published study.
 - Examined how GCMC and equilibrium MD describe adsorption isotherms, selectivity and self-diffusivity.
  
-## 🧰 Technical Skills
-| Area | Skills |
-|---|---|
-| Programming | Python, NumPy, SciPy, Matplotlib, C++ |
-| First principles and atomistic | Quantum ESPRESSO, DFT, AIMD, NEB, LAMMPS, MD |
-| Stochastic and molecular | KMC, Gillespie algorithm |
-| Quantum | PySCF, Qiskit, Qiskit Aer, VQE |
-| Computing | Linux, HPC, SLURM, Git, GitHub |
-| Experimental | CVD, Raman, AFM, FESEM, XPS, XRD, EDS |
+</details>
  
-## 🌱 Currently Exploring
-- **Scientific ML:** physics-informed and data-driven materials simulation.
-- **ML interatomic potentials:** MACE and NequIP.
-- **Graph neural networks:** atomic structures and interactions.
-- **Accelerated simulation:** enhanced sampling, accelerated MD, multiscale modelling.
-- **Quantum algorithms:** variational approaches to electronic structure.
-- **Neuromorphic algorithms:** learning in spiking neural networks.
+---
  
-## 🎓 Education
-**B.Tech in Mechanical Engineering**, Graduated 2026  
+## Tech Stack
+ 
+`Python` `C++` `NumPy` `SciPy` `Matplotlib` `Quantum ESPRESSO` `LAMMPS` `DFT` `AIMD` `NEB` `KMC` `PySCF` `Qiskit` `VQE` `Linux` `SLURM` `Git`
+ 
+**Experimental:** `CVD` `Raman` `AFM` `FESEM` `XPS` `XRD` `EDS`
+ 
+**Currently exploring:** `MACE` `NequIP` `Graph neural networks` `Spiking neural networks` `Accelerated MD` `HPC`
+ 
+## Education
+ **B.Tech in Mechanical Engineering**, Graduated 2026  
  
 ## 🤝 Connect
 [niamtaryan@gmail.com](mailto:niamtaryan@gmail.com) · [LinkedIn](https://www.linkedin.com/in/aryan-ac-in/) · [Website](https://aryan-mat-research.github.io/aryan/)
