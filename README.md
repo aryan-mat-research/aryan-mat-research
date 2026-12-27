@@ -12,35 +12,40 @@
 > My methods include first-principles modelling (DFT, AIMD), molecular dynamics (LAMMPS), stochastic modelling (KMC), finite element analysis (FEA), quantum algorithms for materials simulation (VQE), scientific machine learning and high-performance computing (HPC). I am also studying spiking neural network algorithms.
 
 ## Future Research Map
+## Future Research Map
+
+**Aim:** predict the structure, growth and properties of 2D TMDCs at lower computational cost.
 
 ```mermaid
+%%{init: {"themeVariables": {"fontSize": "24px"}, "flowchart": {"nodeSpacing": 15, "rankSpacing": 15, "padding": 4}}}%%
 flowchart LR
-  Q["Predict the structure, growth and properties of 2D TMDCs<br/>at lower computational cost"]
-  subgraph E["1. Electronic scale"]
-    D["DFT and AIMD<br/>energies, forces, barriers"]
-    V["VQE<br/>small correlated fragments"]:::explore
+  subgraph E["1. Electronic"]
+    D["DFT and AIMD<br/>energies, forces,<br/>barriers"]
+    V["VQE<br/>small<br/>fragments"]:::explore
   end
-  subgraph L["2. Learned models (algorithm core)"]
-    M["Scientific ML<br/>interatomic potentials"]
-    S["Spiking neural networks<br/>low-cost surrogates"]:::explore
+  subgraph L["2. Learned models (core)"]
+    M["Scientific ML<br/>potentials"]
+    S["Spiking<br/>neural nets"]:::explore
   end
-  subgraph A["3. Atomistic and kinetic scale (algorithm core)"]
-    MD["Molecular dynamics<br/>LAMMPS"]
-    K["Kinetic Monte Carlo<br/>growth kinetics"]
+  subgraph A["3. Atomistic + kinetic (core)"]
+    MD["MD<br/>LAMMPS"]
+    K["Kinetic<br/>Monte Carlo"]
   end
-  subgraph C["4. Continuum scale"]
-    F["FEA<br/>strain and mechanical response"]
+  subgraph C["4. Continuum"]
+    F["FEA<br/>strain and<br/>mechanics"]
   end
-  D -->|training data| M
-  V -.->|benchmarks| D
+  D -->|training<br/>data| M
+  V -.->|bench-<br/>marks| D
   M -->|forces| MD
-  S -.->|compare accuracy and cost| M
+  S -.->|compare| M
   MD -->|events| K
   D -->|barriers| K
   K -->|morphology| F
-  D -->|elastic constants| F
+  D -->|elastic<br/>constants| F
   classDef explore stroke-dasharray:6 4,stroke-width:2px
 ```
+
+HPC supports all scales. Dashed items and links are exploratory.
 ## 🎓 PhD Goal
 I want to develop computational algorithms that make materials simulation faster and less costly while keeping it physically accurate. My focus is on stochastic simulation, optimisation and machine-learned models, supported by first-principles physics and tested on the growth and properties of two-dimensional semiconductors.
  
