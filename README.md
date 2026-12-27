@@ -195,19 +195,17 @@ To build scalable tools that guide experiments and help design new semiconductor
  
 ---
  
-## Tech Stack
+### ⚙️ Tech Stack
  
-`Python` `C++` `NumPy` `SciPy` `Matplotlib` `Quantum ESPRESSO` `LAMMPS` `DFT` `AIMD` `NEB` `KMC` `PySCF` `Qiskit` `VQE` `Linux` `SLURM` `Git`
+`Density functional theory (DFT)` · `AIMD` · `Molecular dynamics (MD)` · `Kinetic Monte Carlo` · `Quantum ESPRESSO` · `LAMMPS` · `PySCF` · `Qiskit` · `Python` · `NumPy` · `SciPy` · `C++` · `Linux` · `SLURM` · `Git`
  
-**Experimental:** `CVD` `Raman` `AFM` `FESEM` `XPS` `XRD` `EDS`
+`2D semiconductors` · `Crystal growth` · `Multiscale modelling` · `FEA` · `CVD` · `Raman` · `AFM` · `FESEM` · `XPS` · `XRD` · `EDS`
  
-**Currently exploring:** `MACE` `NequIP` `Graph neural networks` `Spiking neural networks` `Accelerated MD` `HPC`
+**Currently exploring:** `MACE` · `NequIP` · `Graph neural networks` · `Spiking neural networks` · `HPC`
  
-## Education
- **B.Tech in Mechanical Engineering**, Graduated 2026  
+---
  
-## 🤝 Connect
-[niamtaryan@gmail.com](mailto:niamtaryan@gmail.com) · [LinkedIn](https://www.linkedin.com/in/aryan-ac-in/) · [Website](https://aryan-mat-research.github.io/aryan/)
+### 🎓 Education
  
-<p align="center"><i>Developing computational methods to understand and simulate semiconductor materials.</i></p>
+**B.Tech in Mechanical Engineering**, 2026
  
