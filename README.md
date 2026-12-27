@@ -42,20 +42,11 @@ flowchart TB
   H["HPC: parallel algorithms across all scales"]
   C --- H
   classDef explore stroke-dasharray:6 4,stroke-width:2px
-%%{init: {
-  "flowchart": {
-    "nodeSpacing": 15,
-    "rankSpacing": 18,
-    "padding": 4,
-    "useMaxWidth": true
-  },
-  "themeVariables": {
-    "fontSize": "10px"
-  }
-}}%%
-  
 ```
-
+Dashed items and links are exploratory.
+ 
+## 🎓 PhD Goal
+I want to develop computational algorithms that make materials simulation faster and less costly while keeping it physically accurate. My focus is on stochastic simulation, optimisation and machine-learned models, supported by first-principles physics and tested on the growth and properties of two-dimensional semiconductors.
  
 ## 🎯 Research Interests
 | | |
@@ -165,14 +156,10 @@ flowchart TB
 - Compression from 0–30 N: structural steel, Ti-6Al-4V, magnesium alloy.
 - Von Mises stress, deformation, apparent Young's modulus, mesh convergence and Gibson–Ashby validation.
  
-<!-- HIDDEN UNTIL CONFIRMED. Delete this line and the closing marker only if you ran these simulations yourself.
-### Gas Adsorption and Diffusion in Bio-MOF-11 (B.Tech semester project, Aug – Nov 2025)
+### 🧪 Gas Adsorption and Diffusion in Bio-MOF-11 (B.Tech semester project, Aug – Nov 2025)
 *Supervisor: Dr. Aruna Thakur*
-- GCMC simulations of single and binary adsorption of CO₂, CH₄ and H₂ across pressures.
-- Isotherms, gas loading and selectivity at different compositions.
-- Equilibrium MD self-diffusivities under different loadings.
-- Preferential CO₂ adsorption, faster H₂ diffusion than CO₂, anisotropic transport.
--->
+- Studied CO₂, CH₄ and H₂ adsorption and diffusion in Bio-MOF-11, using data from a published study.
+- Examined how GCMC and equilibrium MD describe adsorption isotherms, selectivity and self-diffusivity.
  
 ## 🧰 Technical Skills
 | Area | Skills |
