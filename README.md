@@ -15,7 +15,7 @@
 * 🚀 **Currently exploring:** scientific machine learning, spiking neural networks and HPC
 
 ---
-## Future Research Map
+## Research Map
 
 ```mermaid
 %%{init: {"themeVariables": {"fontSize": "24px"}, "flowchart": {"nodeSpacing": 15, "rankSpacing": 15, "padding": 4}}}%%
