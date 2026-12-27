@@ -7,9 +7,11 @@
 </p>
  
 ## 👤 About Me
-> I am a 2026 mechanical engineering graduate and PhD applicant focused on developing algorithms, computational methods and materials simulations for two-dimensional semiconductors (TMDCs). My goal is to understand their physical properties and to develop simulations that reveal them faster and at lower computational cost.
->
-> My methods include first-principles modelling (DFT, AIMD), molecular dynamics (LAMMPS), stochastic modelling (KMC), finite element analysis (FEA), quantum algorithms for materials simulation (VQE), scientific machine learning and high-performance computing (HPC). I am also studying spiking neural network algorithms.
+I am a 2026 mechanical engineering graduate and PhD applicant working in computational materials science, with a focus on two-dimensional semiconductors (TMDCs).
+
+**Methods I work with:** DFT, AIMD, molecular dynamics (LAMMPS), kinetic Monte Carlo (KMC), finite element analysis (FEA) and the variational quantum eigensolver (VQE)
+
+**Currently learning:** scientific machine learning, spiking neural networks and high-performance computing (HPC)
 
 ## Future Research Map
 
@@ -42,7 +44,11 @@ flowchart LR
   classDef explore stroke-dasharray:6 4,stroke-width:2px
 ```
 ## 🎓 PhD Goal
-I want to develop computational algorithms that make materials simulation faster and less costly while keeping it physically accurate. My focus is on stochastic simulation, optimisation and machine-learned models, supported by first-principles physics and tested on the growth and properties of two-dimensional semiconductors.
+I want to develop algorithms that make materials simulation **faster and less costly while keeping it physically accurate**.
+
+- **Focus:** stochastic simulation, optimisation and machine-learned models
+- **Foundation:** first-principles physics
+- **Testbed:** growth and properties of two-dimensional semiconductors
  
 ## 🎯 Research Interests
 | | |
