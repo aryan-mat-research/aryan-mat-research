@@ -45,13 +45,19 @@ flowchart LR
   D -->|elastic<br/>constants| F
   classDef explore stroke-dasharray:6 4,stroke-width:2px
 ```
-## 🎓 PhD Goal
-My long-term goal is to develop algorithms that connect quantum-mechanical calculations, atomistic simulation and machine learning, so that we can predict the structure, electronic properties and dynamics of two-dimensional semiconductors.
+## 🎯 Research Goal
 
-During my PhD, I want to investigate how these methods can be combined to overcome the cost limits of conventional simulation and reach larger length scales and longer timescales without losing important physics.
+> ### *Connecting quantum mechanics, atoms and machine learning to predict 2D semiconductors*
+**🔭 Long-term goal**
+To develop algorithms that connect quantum-mechanical calculations, atomistic simulation and machine learning, so that we can predict the structure, electronic properties and dynamics of two-dimensional semiconductors.
 
-Ultimately, I hope to build scalable tools that guide experiments and help design new semiconductor materials.
- 
+**🎓 During my PhD**
+To investigate how these methods can be combined to overcome the cost limits of conventional simulation, reaching larger length scales and longer timescales without losing important physics.
+
+**🚀 Ultimately**
+To build scalable tools that guide experiments and help design new semiconductor materials.
+
+---
 ## 🎯 Research Interests
 | | |
 |---|---|
