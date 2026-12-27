@@ -42,8 +42,20 @@ flowchart TB
   H["HPC: parallel algorithms across all scales"]
   C --- H
   classDef explore stroke-dasharray:6 4,stroke-width:2px
+%%{init: {
+  "flowchart": {
+    "nodeSpacing": 15,
+    "rankSpacing": 18,
+    "padding": 4,
+    "useMaxWidth": true
+  },
+  "themeVariables": {
+    "fontSize": "10px"
+  }
+}}%%
+  
 ```
-Dashed items and links are exploratory.
+
  
 ## 🎯 Research Interests
 | | |
