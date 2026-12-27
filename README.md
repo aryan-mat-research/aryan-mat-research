@@ -12,20 +12,17 @@
 > My methods include first-principles modelling (DFT, AIMD), molecular dynamics (LAMMPS), stochastic modelling (KMC), finite element analysis (FEA), quantum algorithms for materials simulation (VQE), scientific machine learning and high-performance computing (HPC). I am also studying spiking neural network algorithms.
 
 ## Future Research Map
-## Future Research Map
-
-**Aim:** predict the structure, growth and properties of 2D TMDCs at lower computational cost.
 
 ```mermaid
 %%{init: {"themeVariables": {"fontSize": "24px"}, "flowchart": {"nodeSpacing": 15, "rankSpacing": 15, "padding": 4}}}%%
 flowchart LR
   subgraph E["1. Electronic"]
     D["DFT and AIMD<br/>energies, forces,<br/>barriers"]
-    V["VQE<br/>small<br/>fragments"]:::explore
+    V["VQE<br/>small<br/>fragments"]:
   end
   subgraph L["2. Learned models (core)"]
     M["Scientific ML<br/>potentials"]
-    S["Spiking<br/>neural nets"]:::explore
+    S["Spiking<br/>neural nets"]:
   end
   subgraph A["3. Atomistic + kinetic (core)"]
     MD["MD<br/>LAMMPS"]
