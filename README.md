@@ -46,11 +46,11 @@ flowchart LR
   classDef explore stroke-dasharray:6 4,stroke-width:2px
 ```
 ## 🎓 PhD Goal
-I want to develop algorithms that make materials simulation **faster and less costly while keeping it physically accurate**.
+My long-term goal is to develop algorithms that connect quantum-mechanical calculations, atomistic simulation and machine learning, so that we can predict the structure, electronic properties and dynamics of two-dimensional semiconductors.
 
-- **Focus:** stochastic simulation, optimisation and machine-learned models
-- **Foundation:** first-principles physics
-- **Testbed:** growth and properties of two-dimensional semiconductors
+During my PhD, I want to investigate how these methods can be combined to overcome the cost limits of conventional simulation and reach larger length scales and longer timescales without losing important physics.
+
+Ultimately, I hope to build scalable tools that guide experiments and help design new semiconductor materials.
  
 ## 🎯 Research Interests
 | | |
@@ -184,7 +184,7 @@ I want to develop algorithms that make materials simulation **faster and less co
 - **Neuromorphic algorithms:** learning in spiking neural networks.
  
 ## 🎓 Education
-**B.Tech in Mechanical Engineering**, National Institute of Advanced Manufacturing Technology, Ranchi (2026)
+**B.Tech in Mechanical Engineering**, Graduated 2026  
  
 ## 🤝 Connect
 [niamtaryan@gmail.com](mailto:niamtaryan@gmail.com) · [LinkedIn](https://www.linkedin.com/in/aryan-ac-in/) · [Website](https://aryan-mat-research.github.io/aryan/)
