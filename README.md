@@ -80,8 +80,7 @@ To build scalable tools that guide experiments and help design new semiconductor
 - **Experimental growth:** TMDCs on patterned substrates; CVD of MoS₂, MoSe₂, WS₂ and WSe₂.
  
 `DFT` `AIMD` `MD` `Melt–quench` `NEB` `KMC` `Quantum ESPRESSO` `LAMMPS` `Python` `NumPy` `SciPy` `Matplotlib`
-</details>
- 
+</details> 
 <details>
 <summary><b>🟢 Undergraduate Research Assistant, NIAMT Ranchi</b> (Oct 2024 – May 2026)</summary>
  
