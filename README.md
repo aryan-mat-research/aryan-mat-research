@@ -13,29 +13,34 @@
 
 ## Future Research Map
 
-**Aim:** predict the structure, growth and properties of 2D TMDCs at lower computational cost.
-
 ```mermaid
 flowchart LR
-  subgraph E["1. Electronic"]
-    direction TB
-    D["DFT and AIMD"] -.- V["VQE"]:::explore
+  Q["Predict the structure, growth and properties of 2D TMDCs<br/>at lower computational cost"]
+  subgraph E["1. Electronic scale"]
+    D["DFT and AIMD<br/>energies, forces, barriers"]
+    V["VQE<br/>small correlated fragments"]:::explore
   end
-  subgraph L["2. Learned models (core)"]
-    direction TB
-    M["Scientific ML<br/>potentials"] -.- S["Spiking neural<br/>networks"]:::explore
+  subgraph L["2. Learned models (algorithm core)"]
+    M["Scientific ML<br/>interatomic potentials"]
+    S["Spiking neural networks<br/>low-cost surrogates"]:::explore
   end
-  subgraph A["3. Atomistic + kinetic (core)"]
-    direction TB
-    MD["Molecular dynamics"] -->|events| K["Kinetic Monte Carlo"]
+  subgraph A["3. Atomistic and kinetic scale (algorithm core)"]
+    MD["Molecular dynamics<br/>LAMMPS"]
+    K["Kinetic Monte Carlo<br/>growth kinetics"]
   end
-  subgraph C["4. Continuum"]
-    F["FEA"]
+  subgraph C["4. Continuum scale"]
+    F["FEA<br/>strain and mechanical response"]
   end
-  E --> L --> A --> C
+  D -->|training data| M
+  V -.->|benchmarks| D
+  M -->|forces| MD
+  S -.->|compare accuracy and cost| M
+  MD -->|events| K
+  D -->|barriers| K
+  K -->|morphology| F
+  D -->|elastic constants| F
   classDef explore stroke-dasharray:6 4,stroke-width:2px
 ```
- 
 ## 🎓 PhD Goal
 I want to develop computational algorithms that make materials simulation faster and less costly while keeping it physically accurate. My focus is on stochastic simulation, optimisation and machine-learned models, supported by first-principles physics and tested on the growth and properties of two-dimensional semiconductors.
  
