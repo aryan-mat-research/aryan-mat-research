@@ -1,4 +1,3 @@
-
 <h1 align="center">Hi, I'm Aryan 👋</h1>
 
 <h3 align="center">
@@ -14,13 +13,11 @@ Computational Materials Science | Algorithm Development | Semiconductor Material
 ---
 ## About Me
 
-I am interested in developing computational approaches to understand how semiconductor materials evolve, interact, and respond at the atomic scale.
+I am 2026 mechanical engineering graduate and PhD applicant focused on developing algorithms, computational methods and materials simulations for two-dimensional semiconductors (TMDC).
 
-My research lies at the intersection of computational materials science, atomistic modelling, and scientific computing, with a particular focus on semiconductor materials.
+My goal is to understand their physical properties and to develop simulations that reveal them faster and at lower computational cost.
 
-I am particularly drawn to the computational side of materials research: understanding the physics behind material behaviour, translating it into mathematical and computational models, and developing algorithms.
-
-I aspire to contribute to the development of predictive computational frameworks that bring together electronic-structure theory, atomistic simulations, and physics-informed machine learning.
+My methods include first-principles modelling (DFT, AIMD), molecular dynamics (LAMMPS), stochastic modelling (KMC), finite element analysis (FEA), quantum algorithms for materials simulation (VQE) and scientific machine learning (SNN based algorithm) , high-performance computing (HPC).
 
 ## Research Interests
 - Computational Materials Science and Atomistic Modelling
@@ -248,3 +245,5 @@ Chemical Vapour Deposition (CVD) | Raman Spectroscopy | AFM | FESEM | XPS | XRD 
 <p align="center">
   <i>Developing computational methods to understand and simulate semiconductor materials.</i>
 </p>
+
+
