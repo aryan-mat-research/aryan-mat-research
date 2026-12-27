@@ -14,7 +14,7 @@
 ## Future Research Map
 
 ```mermaid
-flowchart TB
+flowchart LR
   Q["Predict the structure, growth and properties of 2D TMDCs<br/>at lower computational cost"]
   subgraph E["1. Electronic scale"]
     D["DFT and AIMD<br/>energies, forces, barriers"]
