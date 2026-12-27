@@ -41,8 +41,6 @@ flowchart LR
   D -->|elastic<br/>constants| F
   classDef explore stroke-dasharray:6 4,stroke-width:2px
 ```
-
-HPC supports all scales. Dashed items and links are exploratory.
 ## 🎓 PhD Goal
 I want to develop computational algorithms that make materials simulation faster and less costly while keeping it physically accurate. My focus is on stochastic simulation, optimisation and machine-learned models, supported by first-principles physics and tested on the growth and properties of two-dimensional semiconductors.
  
