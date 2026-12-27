@@ -66,8 +66,7 @@ To build scalable tools that guide experiments and help design new semiconductor
 | 2D semiconductors and TMDCs | Scientific ML and physics-informed modelling |
 | Quantum computing and VQE for materials | |
  
- 
-## Research Experience
+ ### 🧪 Research Experience
  
 <details>
 <summary><b>🟣 Project Assistant, Advanced Electron Devices Lab, IIT Hyderabad</b> (June 2026 – Present)</summary>
@@ -152,7 +151,9 @@ To build scalable tools that guide experiments and help design new semiconductor
 `Python` `OpenCV` `Google Colab`
 </details>
  
-## Projects
+---
+ 
+### 💻 Projects
  
 <details>
 <summary><b>🌀 Quantum Simulation for Molecules and Materials (2026 – Present, independent)</b></summary>
@@ -183,6 +184,14 @@ To build scalable tools that guide experiments and help design new semiconductor
 - Examined how GCMC and equilibrium MD describe adsorption isotherms, selectivity and self-diffusivity.
  
 </details>
+ 
+---
+ 
+### 💬 Let's Connect
+ 
+- 💡 Ask me about **DFT, AIMD, NEB, kinetic Monte Carlo or VQE**
+- 📨 Contact: [niamtaryan@gmail.com](mailto:niamtaryan@gmail.com) 🔗 [LinkedIn](https://www.linkedin.com/in/aryan-ac-in/)
+- 🌐 Personal Website: [aryan-mat-research](https://aryan-mat-research.github.io/aryan/)
  
 ---
  
