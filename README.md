@@ -8,13 +8,17 @@
  
 # 🧑‍💻 About Me
 
-#### Hi, I'm Aryan, a 2026 mechanical engineering graduate , now working at IIT Hyderabad and a PhD applicant.
+#### I am a 2026 mechanical engineering graduate and PhD applicant, currently at IIT Hyderabad.
 
 * 🧮 **Research interests:** computational algorithms for faster, accurate materials simulation, applied to 2D semiconductors (TMDCs)
 * ⚙️ **Methods:** DFT, AIMD, molecular dynamics, KMC, FEA and VQE
 * 🚀 **Currently exploring:** scientific machine learning, spiking neural networks and HPC
 
 ---
+## 🎯 PhD Goal
+
+I want to develop algorithms that connect quantum-mechanical calculations, atomistic simulation and machine learning, to predict the behaviour of 2D semiconductors at larger length scales and longer timescales.
+
 ## Research Map
 
 ```mermaid
