@@ -45,152 +45,27 @@ flowchart LR
   D -->|elastic<br/>constants| F
   classDef explore stroke-dasharray:6 4,stroke-width:2px
 ```
-## 🎯 Research Goal
+### 🧪 Research Experience
 
-> ### *Connecting quantum mechanics, atoms and machine learning to predict 2D semiconductors*
-**🔭 Long-term goal**
-To develop algorithms that connect quantum-mechanical calculations, atomistic simulation and machine learning, so that we can predict the structure, electronic properties and dynamics of two-dimensional semiconductors.
-
-**🎓 During my PhD**
-To investigate how these methods can be combined to overcome the cost limits of conventional simulation, reaching larger length scales and longer timescales without losing important physics.
-
-**🚀 Ultimately**
-To build scalable tools that guide experiments and help design new semiconductor materials.
+| Period | Position | Research focus |
+|:---:|:---|:---|
+| ![Jun 2026 – Present](https://img.shields.io/badge/Jun_2026_–_Present-6d28d9?style=flat-square) | **IIT Hyderabad**<br><sub>Project Assistant</sub> | ⚛️ DFT and KMC studies of 2D semiconductor growth; CVD |
+| ![Oct 2024 – May 2026](https://img.shields.io/badge/Oct_2024_–_May_2026-047857?style=flat-square) | **NIAMT Ranchi**<br><sub>Undergraduate Research Assistant</sub> | 📈 ODE and KMC modelling of Pb²⁺ adsorption |
+| ![Jun – Jul 2025](https://img.shields.io/badge/Jun_–_Jul_2025-c2410c?style=flat-square) | **IIT Gandhinagar**<br><sub>Summer Research Intern</sub> | ⚡ NiAg@Cu electrodes for HMF oxidation |
+| ![Feb – May 2025](https://img.shields.io/badge/Feb_–_May_2025-1d4ed8?style=flat-square) | **Myongji University, South Korea**<br><sub>Research Intern</sub> | ⚙️ Introduction to mortar-based contact mechanics |
+| ![Sep – Dec 2024](https://img.shields.io/badge/Sep_–_Dec_2024-9f1239?style=flat-square) | **Abu Dhabi University, UAE**<br><sub>Research Intern</sub> | 📐 Finite element analysis of auxetic structures |
+| ![Jun – Jul 2024](https://img.shields.io/badge/Jun_–_Jul_2024-a16207?style=flat-square) | **IIT Bhilai**<br><sub>Summer Research Intern</sub> | 🧱 Metal–organic framework coatings |
+| ![Mar – May 2024](https://img.shields.io/badge/Mar_–_May_2024-475569?style=flat-square) | **IIIT Dharwad**<br><sub>Research Intern</sub> | 👁️ Study of Vision Transformers for re-identification |
 
 ---
-## 🎯 Research Interests
-| | |
-|---|---|
-| Computational materials science and atomistic modelling | First-principles methods (DFT, AIMD) |
-| Molecular dynamics (LAMMPS) | KMC and stochastic modelling of growth |
-| 2D semiconductors and TMDCs | Scientific ML and physics-informed modelling |
-| Quantum computing and VQE for materials | |
- 
- ### 🧪 Research Experience
- 
-<details>
-<summary><b>🟣 Project Assistant, Advanced Electron Devices Lab, IIT Hyderabad</b> (June 2026 – Present)</summary>
- 
-*Electrical Engineering · Advisor: Prof. Dr. Shubhadeep Bhattacharjee*
-**Computational Modelling of 2D Semiconductor Growth and Materials Transformation**
-- **First principles:** structural relaxation, atomic configurations and disorder in α-MoO₃ with DFT.
-- **Atomistic simulation:** melt–quench MD for amorphous MoO₃; radial distribution functions, bond lengths, angles, coordination and local bonding.
-- **Incorporation and migration:** S and Se on MoO₃(010) via relaxation, reaction energies and NEB.
-- **KMC:** MoS₂ and MoSe₂ nucleation, island expansion and edge-dependent growth, with differential evolution and ensemble runs compared against experiments.
-- **Experimental growth:** TMDCs on patterned substrates; CVD of MoS₂, MoSe₂, WS₂ and WSe₂.
- 
-`DFT` `AIMD` `MD` `Melt–quench` `NEB` `KMC` `Quantum ESPRESSO` `LAMMPS` `Python` `NumPy` `SciPy` `Matplotlib`
-</details> 
-<details>
-<summary><b>🟢 Undergraduate Research Assistant, NIAMT Ranchi</b> (Oct 2024 – May 2026)</summary>
- 
-*Advisor: Prof. H. Vignesh Babu*
-**Kinetic Modelling and Experiments: Pb²⁺ Adsorption on Fe₃O₄@ZnO Nanocomposites**
-- Built mean-field ODE and Gillespie KMC models of adsorption dynamics.
-- Fitted rate constants with ensemble simulations and least squares.
-- Applied pseudo-first/second-order kinetics and Langmuir and Freundlich isotherms.
-- Compared ODE, KMC and experimental data.
-- Synthesised Fe₃O₄, ZnO and Fe₃O₄@ZnO, including L-cysteine variants, by precipitation and hydrothermal methods.
-- Ran batch adsorption and measured Pb²⁺ by atomic absorption spectroscopy.
- 
-`Python` `NumPy` `SciPy`
-</details>
- 
-<details>
-<summary><b>🟠 Summer Research Intern, IIT Gandhinagar</b> (June – July 2025)</summary>
- 
-*Advisor: Prof. Dr. Biswajit Mondal*
-**NiAg@Cu Foam Electrodes for HMF Oxidation**
-- Fabricated electrodes by electroless Ag deposition and potentiostatic Ni(OH)₂ electrodeposition.
-- Studied alkaline HMF electro-oxidation by cyclic voltammetry and scan-rate analysis.
-- Compared NiAg@Cu, NiCu, AgCu and bare Cu electrodes.
-- Characterised morphology, composition, phases and surface chemistry (FESEM, EDS, XRD, XPS).
-</details>
- 
-<details>
-<summary><b>🔵 Research Intern, Myongji University, South Korea</b> (Feb – May 2025)</summary>
- 
-*Supervisor: Prof. Dr. Sanyul Ha*
-**Computational Contact Mechanics: Mortar-Based FEM**
-- Studied mortar-based segment-to-segment formulations for large-deformation, frictional contact.
-- Examined contact locking and discontinuous force transfer in node-to-segment methods.
-- Studied displacement, strain, stress and force residuals in a 1D finite element example.
-</details>
- 
-<details>
-<summary><b>🟤 Research Intern, Abu Dhabi University, UAE</b> (Sep – Dec 2024)</summary>
- 
-*Supervisor: Prof. Dr. Dinu Thomas*
-**Auxetic Materials and Finite Element Analysis**
-- Simulated re-entrant honeycombs under compression in ANSYS Workbench.
-- Built geometries and meshes and set boundary conditions.
-- Analysed total deformation and maximum principal elastic strain.
-</details>
- 
-<details>
-<summary><b>🟡 Summer Research Intern, IIT Bhilai</b> (June – July 2024)</summary>
- 
-*Advisor: Prof. Dr. Uday Raj*
-**Metal–Organic Framework Coatings**
-- Synthesised ZIF-8, ZIF-67, Cu-BTC, Cu-BDC and UiO-66 derivatives (solution, layer-by-layer, solvothermal).
-- Coated cellulose/bamboo fabrics and aluminium by dip and spin coating.
-- Studied phases and crystallinity by powder XRD.
-- Measured coating loading and water retention gravimetrically.
-</details>
- 
-<details>
-<summary><b>⚪ Research Intern, IIIT Dharwad</b> (Mar – May 2024)</summary>
- 
-*Supervisor: Prof. Dr. Sunil C. K.*
-**Amur Tiger Re-Identification with Transformers**
-- Studied ViT, MGN and NFormer architectures on the ATRW dataset.
-- Explored augmentation: resizing, flipping, colour transforms, normalisation, random erasing.
-- Explored a ViT implementation and metrics (mAP, Top-1, Top-5).
- 
-`Python` `OpenCV` `Google Colab`
-</details>
- 
----
- 
+
 ### 💻 Projects
- 
-<details>
-<summary><b>🌀 Quantum Simulation for Molecules and Materials (2026 – Present, independent)</b></summary>
- 
-- PySCF + Qiskit workflow for molecular electronic Hamiltonians.
-- Classical reference calculations and electronic configurations.
-- Active-space reduction, fermion-to-qubit mapping and VQE.
-- Excitation-based ansätze and energy convergence against classical references.
- 
-</details>
- 
-<details>
-<summary><b>🧊 Schwarz Primitive TPMS Lattices (B.Tech major project, Jan – May 2026, grade A+)</b></summary>
- 
-*Supervisor: Dr. Aruna Thakur*
-- Implicit Fourier level-set geometry; 3×3×3 lattice at 9.4% relative density (voxelisation, Marching Cubes).
-- B-Rep/STEP reconstruction with a hex-dominant/tetrahedral mesh.
-- Compression from 0–30 N: structural steel, Ti-6Al-4V, magnesium alloy.
-- Von Mises stress, deformation, apparent Young's modulus, mesh convergence and Gibson–Ashby validation.
- 
-</details>
- 
-<details>
-<summary><b>🧪 Gas Adsorption and Diffusion in Bio-MOF-11 (B.Tech semester project, Aug – Nov 2025)</b></summary>
- 
-*Supervisor: Dr. Aruna Thakur*
-- Studied CO₂, CH₄ and H₂ adsorption and diffusion in Bio-MOF-11, using data from a published study.
-- Examined how GCMC and equilibrium MD describe adsorption isotherms, selectivity and self-diffusivity.
- 
-</details>
- 
----
- 
-### 💬 Let's Connect
- 
-- 💡 Ask me about **DFT, AIMD, NEB, kinetic Monte Carlo or VQE**
-- 📨 Contact: [niamtaryan@gmail.com](mailto:niamtaryan@gmail.com) 🔗 [LinkedIn](https://www.linkedin.com/in/aryan-ac-in/)
-- 🌐 Personal Website: [aryan-mat-research](https://aryan-mat-research.github.io/aryan/)
+
+| Project | Summary |
+|:---|:---|
+| 🌀 **Quantum Simulation**<br><sub>Independent · 2026 – Present</sub> | VQE workflow for molecular systems using PySCF and Qiskit |
+| 🧊 **TPMS Lattice Structures**<br><sub>B.Tech major project · 2026 · A+</sub> | Geometry generation and finite element compression analysis |
+| 🧪 **Gas Adsorption in Bio-MOF-11**<br><sub>B.Tech semester project · 2025</sub> | Study of GCMC and molecular dynamics analysis using published data |
  
 ---
  
