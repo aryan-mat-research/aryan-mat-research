@@ -8,7 +8,7 @@
  
 # 🧑‍💻 About Me
 
-#### I am a 2026 mechanical engineering graduate and PhD applicant, currently at IIT Hyderabad.
+#### I am 2026 mechanical engineering graduate and PhD applicant, currently working at IIT Hyderabad.
 
 * 🧮 **Research interests:** computational algorithms for faster, accurate materials simulation, applied to 2D semiconductors (TMDCs)
 * ⚙️ **Methods:** DFT, AIMD, molecular dynamics, KMC, FEA and VQE
@@ -20,7 +20,6 @@
 I want to develop algorithms that connect quantum-mechanical calculations, atomistic simulation and machine learning, to predict the behaviour of 2D semiconductors at larger length scales and longer timescales.
 
 ## Research Map
-
 ```mermaid
 %%{init: {"themeVariables": {"fontSize": "24px"}, "flowchart": {"nodeSpacing": 15, "rankSpacing": 15, "padding": 4}}}%%
 flowchart LR
